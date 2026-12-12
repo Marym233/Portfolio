@@ -7,7 +7,7 @@
     "url": "https://maryamshah.dev",
     "email": "marym.shah@outlook.com",
     "location": "Dublin, Ireland",
-    "cvFile": "Maryam-Shah-CV.pdf",
+    "cvFile": "Maryam-Shah.pdf",
     "themeColor": "#C2185B",
     "ogImage": "assets/img/og-image.png"
   },
@@ -33,8 +33,8 @@
     "photoAlt": "Maryam Shah",
     "lead": "I'm a Computing with Cloud Computing student at TU Dublin (Class of 2028) with a deep fascination for the \"invisible\" side of technology.",
     "paragraphs": [
-      "My foundation is built on HTML, CSS, JavaScript and Python, but my real interest lies in the complexity of backend architecture and how robust network systems support the modern web.",
-      "With my full-time course, I'm also taking Part-time course in CISCO Networks and System Administration at TUD aswell. This Course helps me strengthen my knowledge in network, Routing and Switching, Scaling network and system admin."  
+      "My foundation is built on HTML, CSS, JavaScript and Python, but my real interest lies in the complexity of backend architecture and how robust network systems support the modern web."
+        
     ],
     "facts": [
       { "label": "Based in", "value": "Dublin, Ireland" },
@@ -53,21 +53,21 @@
         "role": "Sales Associate",
         "org": "American Vintage",
         "meta": "Part-time · Exchequer St, Dublin · On-site",
-        "summary": "I'm in a team of 4, i open and close the store, focus on Customer experience and restocking aswell as sales. I except and put away deliveries."
+        "summary": "Deliver a premium customer experience through personalised service and styling support. Maintain luxury retail standards, visual merchandising, and boutique presentation. Prepare the store for opening and assist with closing procedures, stock management, and replenishment. Contribute to sales targets through strong customer engagement and product knowledge."
       },
       {
         "when": "Apr 2026 — July 2026",
         "role": "Sales Consultant",
         "org": "eir Ireland",
         "meta": "Part-time · Portlaoise, Co. Laois · On-site",
-        "summary": "Customer-facing sales role advising on eir's products and services. I also explained the technology in easy way to some customers as they found the fast growing technology stressful"
+        "summary": "Advised customers on mobile and broadband products. Achieved sales targets through consultative selling. Resolved customer queries and provided product support. I also explained how technology works for the elderly customers as it was very stressful for them."
       },
       {
         "when": "Jan 2025 — Sep 2025",
         "role": "Sales Associate",
         "org": "American Vintage",
         "meta": "Full-time · Kildare, Co. Kildare · On-site",
-        "summary": "I worked as a team of 5, I focused on customer experience. I opened and closed the store aswell as managed deliveries and store display."
+        "summary": "Delivered a premium and personalised customer experience, providing styling advice and product recommendations. Maintained boutique presentation through high visual merchandising and housekeeping standards. Prepared the boutique for opening and completed end-of-day closing procedures, including stock replenishment and store recovery. Supported sales objectives while building strong customer relationships and promoting brand values."
       },
       {
         "when": "Oct 2024 — Dec 2024",
@@ -143,13 +143,8 @@
     "items": [
       {
         "title": "Technological University Dublin",
-        "sub": "BSc, Computer Science (Computing with Cloud Computing)",
+        "sub": "BSc, Computer Science (Computing with Cloud Computing) Deferred for 2026/2027 achedemic year",
         "when": "Sep 2024 — May 2028"
-      },
-      {
-        "title": "Technological University Dublin",
-        "sub": "Certificate in CISCO CCNA, (CISCO Networks and System Administration with Work Experience)",
-        "when": "Sep 2026 — May 2027"
       },
       {
         "title": "Introduction to IoT",
